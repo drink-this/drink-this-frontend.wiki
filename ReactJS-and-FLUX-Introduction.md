@@ -183,3 +183,6 @@ The Action matches the the endpoint and maps based on the constant `GET_EXAMPLE_
 ***
 # React-Router
 
+***
+# Additional Resources to Read
+[What is `export default`?](https://developer.mozilla.org/en-US/docs/web/javascript/reference/statements/export)
