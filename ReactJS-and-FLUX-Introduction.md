@@ -141,7 +141,7 @@ import './auth_store_actioins/login.js'; // another example
 ```
 When the application is booted up this file is executed and the actions are then registered to the app.
 ***
-# Router and React-Router
+# Router (not to be confused with the React-Router)
 Router in the application core is just a way to prepare the request that Axios uses to send an http request. 
 
 To setup an enpoint for the backend or an API endpoint, navigate to `src/config/routes.js`
@@ -180,3 +180,6 @@ This will return
 }
 ```
 The Action matches the the endpoint and maps based on the constant `GET_EXAMPLE_MESSAGE`.
+***
+# React-Router
+
