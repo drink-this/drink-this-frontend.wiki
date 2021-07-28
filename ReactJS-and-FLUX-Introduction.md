@@ -183,6 +183,19 @@ The Action matches the the endpoint and maps based on the constant `GET_EXAMPLE_
 ***
 # React-Router
 
-***
+[Link to quick start docs](https://reactrouter.com/web/guides/quick-start)
+
+its an NPM package that lets the React framework display different components based on the path of the url.
+
+Using JSX syntax we wrap everything in the `<Router>` tags. Inside of that we the `<Switch>` tag. This tag will look at all of its child routes and render only the first match that it finds. Be sure to put the routes in the correct order as not to overshadow other routes. The last tag is the `<Route>` tag. This tag is used to specify the path to match and what component to render. The path is a string. The component is inside of {} so that React can know which component to use since the component is either a function or a class.
+
+![react-router-screenshot](react-router-screenshot.png)
+
+![react-imports](react-import.png)
+
+The screenshot above shows what were using to pull this all together. We import BrowserRouter and rename it as Router, Switch, and Route from the react-router-dom package. The last four lines are the components we created. Doing this tells React where to find these components and we can use them in this file. Below shows it all together.
+
+![alltogether](alltogether.png)
+
 # Additional Resources to Read
 [What is `export default`?](https://developer.mozilla.org/en-US/docs/web/javascript/reference/statements/export)
