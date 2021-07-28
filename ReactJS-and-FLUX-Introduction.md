@@ -97,7 +97,7 @@ Actions.register(GET_EXAMPLE_MESSAGE, payload => {
 The main pieces here are `Actions.register`, `Axios`, `Router.request`, `.then`, and `Actions.finish(payload)`.
 `Actions.register` will register this action to the Actions singleton where is can be later looked up. This happens only once but the lambda function `payload => { ... } ` is called multiple times when `GET_EXAMPLE_MESSAGE` action is dispatched.
 
-`payload` contains all the information about this action. The main pieces are any data you wish to send over from the component. The name of the action and emitOn.
+`payload` contains all the information about this action. The main pieces are any data you wish to send over from the component is the name of the `action`, any `data` to be send over, and `emitOn`.
 
 #### Example of a payload
 ```js
