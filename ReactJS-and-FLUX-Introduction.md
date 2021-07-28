@@ -32,9 +32,14 @@ Flux comes with three main parts. Stores, actions, and components.
 Mostly a stateless singleton object that manages when a component or components need to be re-rendered or have their state altered by completing an Action and "emitting" an update to specific components.
 
 An example could be a `AuthStore` which communicates to components dealing with logging in, logging out, and registering.
+
+Stores are placed inside of `src/stores/`
+
 ***
 ### Components
 Components have state and properties with `this.state` and `this.props`. `this.state` is mutated or updated using `this.setState({})` using this function `setState` tells react a change occurred and it must re-render the component and it's child components, if any are used in it's render function. `this.props` are only changed during a re-render and never mutated like state is.
+
+Components are placed inside of `src/components/` subdirectories can be created to contain a domain and some organization. Example `src/components/auth/`
 
 ```js
 import React from 'react';
@@ -59,6 +64,8 @@ export default class Title extends React.Component {
 ***
 ### Actions
 Actions are things the components create. When a user clicks a `log in` button then an action is dispatched via an event handler called the `AppDispatcher` which finds the given registered action and performs that action. For instance for the `log in` button, it will send an action called `LOG_IN` passing a `payload` with data containing the user's login information. Since this is a server request the action is in it's own file where the action takes place. When the action is complete an explicit call `Actions.finish(payload)` is called so that the specified store(s) can emit a change on the given components.
+
+Actions are placed inside `src/actions/`. More organization can be created, for example, `src/actions/auth_actions/`
 
 ```js
 // File: src/actions/example_store_actions/
