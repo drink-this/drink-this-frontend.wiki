@@ -25,9 +25,8 @@ In addition to taking input data (accessed via this.props), a component can main
 
 Flux is the application architecture that Facebook uses for building client-side web applications. It complements React's composable view components by utilizing a unidirectional data flow. It's more of a pattern rather than a formal framework.
 ***
-## Stores, Actions, Components
 Flux comes with three main parts. Stores, actions, and components. 
-***
+
 ### Stores
 Mostly a stateless singleton object that manages when a component or components need to be re-rendered or have their state altered by completing an Action and "emitting" an update to specific components.
 
