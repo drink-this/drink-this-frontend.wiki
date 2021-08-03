@@ -199,4 +199,5 @@ The screenshot above shows what were using to pull this all together. We import 
 
 # Additional Resources to Read
 [What is `export default`?](https://developer.mozilla.org/en-US/docs/web/javascript/reference/statements/export)
+
 [React Router Redirects](https://reactrouter.com/web/api/Redirect)
